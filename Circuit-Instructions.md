@@ -24,8 +24,6 @@ The diagram below shows the breadboard layout on the left and the external compo
 
 Disconnect the ESP8266 from USB before soldering. Position the ESP8266 and L9110H as shown in the diagram and solder them to the breadboard. Then install one solid-core wire for each row in the table below.
 
-Coordinates such as `A14` identify the hole where the **wire end** is soldered. For a bus connection, use the bus hole aligned with the indicated column.
-
 | Wire color | Start point | End point |
 |---|---|---|
 | Pink | ESP8266 3V3 (A1) | Lower + bus, column 1 |
@@ -85,7 +83,6 @@ Use male-to-female jumper wires on the breadboard. Solder the male end to the li
 >   delay(2000);
 > }
 > ```
->
 > After the test, disconnect USB and remove the toy motor before continuing.
 
 #### 3. Attach the remaining breadboard jumper wires
