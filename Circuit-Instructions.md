@@ -55,6 +55,26 @@ Solder the male ends of jumper wires **1** and **2** to the breadboard as shown 
 > <img alt="Toy motor with one jumper wire connected to each terminal" src="https://github.com/user-attachments/assets/e22346b9-339f-4fbe-adb8-58065558564e" />
 >
 > Reconnect the ESP8266 to USB and upload the sketch below. The motor should run for 5 seconds in each direction, with a 2-second pause before each reversal.
+> ```cpp
+> void setup() {
+>   pinMode(D1, OUTPUT);
+>   pinMode(D2, OUTPUT);
+>   digitalWrite(D1, LOW);
+>   digitalWrite(D2, LOW);
+> }
+>
+> void loop() {
+>   digitalWrite(D1, HIGH);
+>   delay(5000);
+>   digitalWrite(D1, LOW);
+>   delay(2000);
+>
+>   digitalWrite(D2, HIGH);
+>   delay(5000);
+>   digitalWrite(D2, LOW);
+>   delay(2000);
+> }
+>```
 
 #### 3. Attach the remaining jumper wires
 
