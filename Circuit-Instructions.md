@@ -57,7 +57,7 @@ Solder the male ends of jumper wires **1** and **2** to the breadboard as shown 
 >
 > <img alt="Toy motor with one jumper wire connected to each terminal" src="https://github.com/user-attachments/assets/e22346b9-339f-4fbe-adb8-58065558564e" />
 >
-> Reconnect the ESP8266 to USB and upload the sketch below. The motor should run in one direction for 5 seconds, pause for 2 seconds, then run in the opposite direction for 5 seconds. After another 2-second pause, the cycle repeats.
+> Reconnect the ESP8266 to USB and upload the sketch below. The motor should run in one direction for 5 seconds, pause for 2 seconds, then run in the opposite direction for 5 seconds. After another 2-second pause, the cycle should repeat.
 > ```cpp
 > void setup() {
 >   pinMode(D1, OUTPUT);
