@@ -22,7 +22,7 @@ The diagram below shows the breadboard layout on the left and the external compo
 
 ### 1. Solder the integrated circuits
 Disconnect the ESP8266 from USB before soldering. Position the ESP8266 and L9110H as shown in the diagram and solder them to the breadboard. 
-### 1. Solder the solid-core wires
+### 2. Solder the solid-core wires
 Solder one solid-core wire for each row in the table below.
 
 | Wire color | Start point | End point |
