@@ -26,5 +26,6 @@
 >   delay(2000);
 > }
 >```
-3. Solder jumper wires to the breadboard. All jumpers soldered to the breadboard should be male to female jumper wires, with the male end soldered to the breadboard.
-4. Solder 
+3. Solder jumper wires to the breadboard. All jumpers soldered to the breadboard should be male-to-female jumper wires, with the male end soldered to the breadboard.
+4. Attach male-to-male jumper wires to each pushbutton screw terminal: unscrew the terminals, insert one end into the terminal, re-screw. 
+5. Solder male-to-male jumper wires to the potentiometer. Looking at the potentiometer from the top down, from left to right,
