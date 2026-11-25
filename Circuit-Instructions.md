@@ -23,8 +23,7 @@ The diagram below shows the breadboard layout on the left and the external compo
 ### 1. Solder the integrated circuits
 Disconnect the ESP8266 from USB before soldering. Position the ESP8266 and L9110H as shown in the diagram and solder them to the breadboard. 
 ### 2. Solder the solid-core wires
-Solder one solid-core wire for each row in the table below.
-
+For each row in the table below, cut a piece of solid-core wire to fit between the two listed endpoints. Strip both ends, insert them into the indicated holes, and solder them in place.
 | Wire color | Start point | End point |
 |---|---|---|
 | Red | ESP8266 3V3 (A1) | Lower + bus, column 1 |
@@ -41,6 +40,7 @@ Solder one solid-core wire for each row in the table below.
 | Yellow | ESP8266 D1 (A14) | L9110H IA (A19) |
 | Blue | ESP8266 D2 (A13) | L9110H IB (A20) |
 
+The photo below shows the board with all solid-core wires installed.
 <img alt="withsolidcorev2" src="https://github.com/user-attachments/assets/03b54a21-bc48-446e-9b25-319dc73883b1" />
 
 ### 2. Attach the motor output wires
