@@ -64,7 +64,7 @@ With USB disconnected, solder the male end of each male-to-female jumper wire **
 |---|---|---|---|
 | 3 | Black | Upper − bus (GND), column 14 | Potentiometer, left terminal |
 | 4 | Purple | ESP8266 A0 (J15) | Potentiometer, center terminal (wiper) |
-| 5 | Pink | Upper + bus (3.3 V), column 16 | Potentiometer, right terminal |
+| 5 | Red | Upper + bus (3.3 V), column 16 | Potentiometer, right terminal |
 | 6 | Black | Lower − bus (GND), column 5 | Upper pushbutton, left terminal |
 | 7 | Blue | ESP8266 D7 (A6) | Upper pushbutton, right terminal |
 | 8 | Yellow | ESP8266 D6 (A7) | Lower pushbutton, left terminal |
