@@ -112,3 +112,9 @@ Hold the potentiometer with the shaft facing you and the terminals pointing down
 Loosen each terminal screw, insert one end of a jumper wire, and retighten the screw.
 
 <img alt="Pushbuttons with jumper wires attached to the screw terminals" src="https://github.com/user-attachments/assets/d1dc0505-55bf-42ca-a006-cc8710f372ec" />
+
+### 5. Upload code to the ESP8266
+Reattach the usb.
+You can either use the wifi enabled code or the non-wifi enabled code
+Upload the sketch
+The controller should function at this point if you plug in the jumper wires to their associated ... this is a reccomended test at this point. After this, you can proceed to project box assembly (link that part of the wiki)
