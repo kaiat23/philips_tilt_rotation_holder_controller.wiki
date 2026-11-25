@@ -16,6 +16,7 @@
 3. Confirm on the ESP8266 is blinking
 ### Building the Circuit
 <img alt="circuit_diagram" src="https://github.com/user-attachments/assets/3ee1a514-5dc7-4940-b060-74fb5d07fb57" />
+
 1. Solder the ESP8266 to the breadboard
 2. Solder the L9110H to the breadboard
 > [!NOTE]
