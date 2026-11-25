@@ -26,15 +26,15 @@ Disconnect the ESP8266 from USB before soldering. Position the ESP8266 and L9110
 
 | Wire color | Start point | End point |
 |---|---|---|
-| Pink | ESP8266 3V3 (A1) | Lower + bus, column 1 |
+| Red | ESP8266 3V3 (A1) | Lower + bus, column 1 |
 | Black | ESP8266 GND (A2) | Lower − bus, column 2 |
 | Black | ESP8266 GND (A9) | Lower − bus, column 9 |
 | Black | ESP8266 GND (J2) | Upper − bus, column 2 |
 | Black | ESP8266 GND (J6) | Upper − bus, column 6 |
-| Pink | Lower + bus, column 29 | Upper + bus, column 29 |
+| Red | Lower + bus, column 29 | Upper + bus, column 29 |
 | Black | Lower − bus, column 30 | Upper − bus, column 30 |
-| Pink | Upper + bus, column 19 | L9110H VCC (J19) |
-| Pink | Upper + bus, column 20 | L9110H VCC (J20) |
+| Red | Upper + bus, column 19 | L9110H VCC (J19) |
+| Red | Upper + bus, column 20 | L9110H VCC (J20) |
 | Black | L9110H GND (A18) | Lower − bus, column 18 |
 | Black | L9110H GND (A21) | Lower − bus, column 21 |
 | Yellow | ESP8266 D1 (A14) | L9110H IA (A19) |
@@ -42,52 +42,33 @@ Disconnect the ESP8266 from USB before soldering. Position the ESP8266 and L9110
 
 #### 2. Attach the motor output wires
 
-Use male-to-female jumper wires on the breadboard. Solder the male end to the listed hole and leave the female end free to connect to the corresponding component wire. Start with **wires 1 and 2** so you can test the motor before attaching the remaining wires.
+Solder the male ends of jumper wires **1** and **2** to the breadboard as shown below. Leave the female ends free.
 
-| Jumper | Wire color | Breadboard endpoint | External endpoint (as drawn) |
+| Jumper | Wire color | Breadboard endpoint | External endpoint |
 |---|---|---|---|
-| 1 | Pink | L9110H OB (J18) | Left binding post |
+| 1 | Red | L9110H OB (J18) | Left binding post |
 | 2 | Black | L9110H OA (J21) | Right binding post |
-| 3 | Black | Upper − bus, column 14 | Potentiometer, left terminal (GND) |
+
+> [!TIP]
+> **Optional motor test.** At this stage, you can check that the motor runs in both directions before wiring the remaining components. With USB disconnected, connect wire **1** to one terminal of a toy motor and wire **2** to the other.
+>
+> <img alt="Toy motor with one jumper wire connected to each terminal" src="https://github.com/user-attachments/assets/e22346b9-339f-4fbe-adb8-58065558564e" />
+>
+> Reconnect the ESP8266 to USB and upload the sketch below. The motor should run for 5 seconds in each direction, with a 2-second pause before each reversal.
+
+#### 3. Attach the remaining jumper wires
+
+With USB disconnected, solder the male end of each male-to-female jumper wire **3–9** to the breadboard location listed below. Leave the female ends free for the potentiometer and pushbutton connections in step 4. Left and right refer to the components as shown in the circuit diagram.
+
+| Jumper | Wire color | Breadboard endpoint | External endpoint |
+|---|---|---|---|
+| 3 | Black | Upper − bus (GND), column 14 | Potentiometer, left terminal |
 | 4 | Purple | ESP8266 A0 (J15) | Potentiometer, center terminal (wiper) |
-| 5 | Pink | Upper + bus, column 16 | Potentiometer, right terminal (3.3 V) |
-| 6 | Black | Lower − bus, column 5 | Upper pushbutton, left terminal |
+| 5 | Pink | Upper + bus (3.3 V), column 16 | Potentiometer, right terminal |
+| 6 | Black | Lower − bus (GND), column 5 | Upper pushbutton, left terminal |
 | 7 | Blue | ESP8266 D7 (A6) | Upper pushbutton, right terminal |
 | 8 | Yellow | ESP8266 D6 (A7) | Lower pushbutton, left terminal |
-| 9 | Black | Lower − bus, column 8 | Lower pushbutton, right terminal |
-
-> [!NOTE]
-> **Optional motor test.** Connect wire 1 to one terminal of a toy motor and wire 2 to the other, as shown below.
->
-> <img alt="Toy motor with one jumper wire connected to each motor terminal" src="https://github.com/user-attachments/assets/e22346b9-339f-4fbe-adb8-58065558564e" />
->
-> Reconnect the ESP8266 to USB and upload the following sketch. The motor should run for 5 seconds in one direction, pause for 2 seconds, then run for 5 seconds in the opposite direction. The cycle repeats with a 2-second pause after each run.
->
-> ```cpp
-> void setup() {
->   pinMode(D1, OUTPUT);
->   pinMode(D2, OUTPUT);
->   digitalWrite(D1, LOW);
->   digitalWrite(D2, LOW);
-> }
->
-> void loop() {
->   digitalWrite(D1, HIGH);
->   delay(5000);
->   digitalWrite(D1, LOW);
->   delay(2000);
->
->   digitalWrite(D2, HIGH);
->   delay(5000);
->   digitalWrite(D2, LOW);
->   delay(2000);
-> }
-> ```
-> After the test, disconnect USB and remove the toy motor before continuing.
-
-#### 3. Attach the remaining breadboard jumper wires
-
-Solder the male ends of wires **3–9** to the breadboard endpoints listed in the jumper table.
+| 9 | Black | Lower − bus (GND), column 8 | Lower pushbutton, right terminal |
 
 #### 4. Wire the external components
 
