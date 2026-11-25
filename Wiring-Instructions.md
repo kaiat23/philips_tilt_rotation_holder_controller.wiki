@@ -1,5 +1,5 @@
 ### Building the Circuit
-<img width="1412" height="798" alt="circuit_diagram" src="https://github.com/user-attachments/assets/3ee1a514-5dc7-4940-b060-74fb5d07fb57" />
+<img alt="circuit_diagram" src="https://github.com/user-attachments/assets/3ee1a514-5dc7-4940-b060-74fb5d07fb57" />
 
 
 1. Solder the ESP8266 to the breadboard
