@@ -20,9 +20,10 @@ The diagram below shows the breadboard layout on the left and the external compo
 
 <img alt="Circuit diagram showing the breadboard wiring and numbered connections to the binding posts, potentiometer, and pushbuttons" src="https://github.com/user-attachments/assets/43176b6f-fa30-4e97-8a9e-234aebca25f5" />
 
+#### 1. Solder the integrated circuits
+Disconnect the ESP8266 from USB before soldering. Position the ESP8266 and L9110H as shown in the diagram and solder them to the breadboard. 
 #### 1. Solder the solid-core wires
-
-Disconnect the ESP8266 from USB before soldering. Position the ESP8266 and L9110H as shown in the diagram and solder them to the breadboard. Then install one solid-core wire for each row in the table below.
+Solder one solid-core wire for each row in the table below.
 
 | Wire color | Start point | End point |
 |---|---|---|
