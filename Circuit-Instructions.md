@@ -17,8 +17,9 @@
 ### Building the Circuit
 <img alt="circuit_diagram" src="https://github.com/user-attachments/assets/3ee1a514-5dc7-4940-b060-74fb5d07fb57" />
 
-1. Solder the ESP8266 to the breadboard
+1. Solder the ESP8266, L9110H, and all solid-core to the breadboard
 2. Solder the L9110H to the breadboard
+3. Solder male-to-female jumper wires 1 and 2 to the breadboard, such that the male end soldered to the breadboard. These should connect to OA and OB pins of the L9110H H-bridge.
 > [!NOTE]
 > To test the circuit at this stage, connect a toy motor to the jumper wires extending from the OA and OB pins of the L9110H H-bridge, with one wire connected to each motor terminal.
 > <img alt="motorconnected" src="https://github.com/user-attachments/assets/e22346b9-339f-4fbe-adb8-58065558564e" />
@@ -44,7 +45,7 @@ Then, upload the following code to the ESP8266. The motor should alternate betwe
 > }
 >```
 
-3. Solder jumper wires to the breadboard. All jumpers soldered to the breadboard should be male-to-female jumper wires, with the male end soldered to the breadboard.
+3. Solder the remaining jumper wires (3–9) to the breadboard. All jumpers soldered to the breadboard should be male-to-female jumper wires, with the male end soldered to the breadboard.
 4. Solder a male-to-male jumper wire to each binding post.
 5. Solder a male-to-male jumper wire to each of the three potentiometer terminals. With the potentiometer shaft facing you (as pictured), connect the left terminal to GND, the center terminal (wiper) to the analog input, and the right terminal to 3.3 V.
 6. Attach a male-to-male jumper wire to each pushbutton screw terminal by loosening the screw, inserting one end of the jumper wire, and retightening the screw to secure it.
