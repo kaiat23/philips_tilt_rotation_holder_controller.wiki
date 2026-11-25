@@ -15,7 +15,7 @@
 2. Click uplaod
 3. Confirm on the ESP8266 is blinking
 ### Building the Circuit
-The diagram below shows the breadboard layout on the left and the external components on the right. Each numbered jumper wire from the breadboard will be connected to the component wire with the same number.
+The diagram below shows the breadboard layout on the left and the external components on the right. The unnumbered colored lines that run between holes on the breadboard represent solid-core wires. The green numbers identify jumper wire ends that plug together.
 <img alt="circuit diagram" src="https://github.com/user-attachments/assets/43176b6f-fa30-4e97-8a9e-234aebca25f5" />
 
 1. Solder the ESP8266, L9110H, and all solid-core wire connections to the breadboard before attaching the numbered jumper wires.
