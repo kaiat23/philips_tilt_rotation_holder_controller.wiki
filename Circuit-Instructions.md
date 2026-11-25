@@ -78,17 +78,17 @@ Solder the male ends of jumper wires **1** and **2** to the breadboard as shown 
 
 #### 3. Attach the remaining jumper wires
 
-With USB disconnected, solder the male end of each male-to-female jumper wire **3–9** to the breadboard location listed below. Leave the female ends free for the potentiometer and pushbutton connections in step 4. Left and right refer to the components as shown in the circuit diagram.
+With USB disconnected, solder the male end of each male-to-female jumper wire **3–9** to the breadboard location listed below. Leave the female ends free for the potentiometer and pushbutton connections in step 4. 
 
 | Jumper | Wire color | Breadboard endpoint | External endpoint |
 |---|---|---|---|
-| 3 | Black | Upper − bus (GND), column 14 | Potentiometer, left terminal |
-| 4 | Purple | ESP8266 A0 (J15) | Potentiometer, center terminal (wiper) |
-| 5 | Red | Upper + bus (3.3 V), column 16 | Potentiometer, right terminal |
-| 6 | Black | Lower − bus (GND), column 5 | Upper pushbutton, left terminal |
-| 7 | Blue | ESP8266 D7 (A6) | Upper pushbutton, right terminal |
-| 8 | Yellow | ESP8266 D6 (A7) | Lower pushbutton, left terminal |
-| 9 | Black | Lower − bus (GND), column 8 | Lower pushbutton, right terminal |
+| 3 | Black | Upper − bus (GND), column 14 | Potentiometer |
+| 4 | Purple | ESP8266 A0 (J15) | Potentiometer (wiper) |
+| 5 | Red | Upper + bus (3.3 V), column 16 | Potentiometer |
+| 6 | Black | Lower − bus (GND), column 5 | Pushbutton 1 |
+| 7 | Blue | ESP8266 D7 (A6) | Pushbutton 1 |
+| 8 | Yellow | ESP8266 D6 (A7) | Pushbutton 2 |
+| 9 | Black | Lower − bus (GND), column 8 | Pushbutton 2 |
 
 #### 4. Wire the external components
 
