@@ -1,28 +1,28 @@
-### Getting Started with the ESP8266
-#### Software Setup
+## Getting Started with the ESP8266
+### Software Setup
 1. Download and install the Arduino IDE ([click here to access the download link](https://support.arduino.cc/hc/en-us/articles/360019833020-Download-and-install-Arduino-IDE))
 2. Open the Arduino IDE and navigate to Settings/Preferences
 3. Paste ```https://arduino.esp8266.com/stable/package_esp8266com_index.json``` into the Additional Boards Manager URLs box
-#### Hardware Setup
+### Hardware Setup
 1. Go to Tools > Board > Boards Manager
 2. Search for espP8266 and install the package by ESP8266 Community
 3. Connect your ESP8266 board to your computer using a micro-usb cable
 4. Select the port connected to your board from the "Select Board" drop-down list (it should be a usbserial port)
 5. In the pop-up window, select "NodeMCU 1.0 (ESP-12E Module)" under "BOARDS" and select the port connected to your board under "PORTS"
 6. Press the left arrow "Upload" button
-#### Test the ESP8266 
+### Test the ESP8266 
 1. Go to File > Examples > ESP8266 > Blink
 2. Click uplaod
 3. Confirm on the ESP8266 is blinking
-### Building the Circuit
+## Building the Circuit
 
 The diagram below shows the breadboard layout on the left and the external components on the right. Each unnumbered line between two breadboard holes represents a solid-core wire. Each green number corresponds to a jumper wire and indicates which jumper wire ends plug together.
 
 <img alt="Circuit diagram showing the breadboard wiring and numbered connections to the binding posts, potentiometer, and pushbuttons" src="https://github.com/user-attachments/assets/43176b6f-fa30-4e97-8a9e-234aebca25f5" />
 
-#### 1. Solder the integrated circuits
+### 1. Solder the integrated circuits
 Disconnect the ESP8266 from USB before soldering. Position the ESP8266 and L9110H as shown in the diagram and solder them to the breadboard. 
-#### 1. Solder the solid-core wires
+### 1. Solder the solid-core wires
 Solder one solid-core wire for each row in the table below.
 
 | Wire color | Start point | End point |
@@ -41,7 +41,7 @@ Solder one solid-core wire for each row in the table below.
 | Yellow | ESP8266 D1 (A14) | L9110H IA (A19) |
 | Blue | ESP8266 D2 (A13) | L9110H IB (A20) |
 
-#### 2. Attach the motor output wires
+### 2. Attach the motor output wires
 
 Solder the male ends of jumper wires **1** and **2** to the breadboard as shown below. Leave the female ends free.
 
@@ -77,7 +77,7 @@ Solder the male ends of jumper wires **1** and **2** to the breadboard as shown 
 > }
 >```
 
-#### 3. Attach the remaining jumper wires
+### 3. Attach the remaining jumper wires
 
 With USB disconnected, solder the male end of each male-to-female jumper wire **3–9** to the breadboard location listed below. Leave the female ends free for the potentiometer and pushbutton connections in step 4. 
 
@@ -91,23 +91,23 @@ With USB disconnected, solder the male end of each male-to-female jumper wire **
 | 8 | Yellow | ESP8266 D6 (A7) | Pushbutton 2 |
 | 9 | Black | Lower − bus (GND), column 8 | Pushbutton 2 |
 
-#### 4. Wire the external components
+### 4. Wire the external components
 
 Use male-to-male jumper wires for the external components. Attach one end to the component as described below. The free end will plug into the matching female jumper on the breadboard.
 
-##### a. Binding posts (wires 1 and 2)
+#### a. Binding posts (wires 1 and 2)
 
 Solder one jumper wire to each binding post. As shown in the circuit diagram, the left post connects to wire 1 (OB) and the right post connects to wire 2 (OA).
 
 <img alt="Jumper wires soldered to the binding posts" src="https://github.com/user-attachments/assets/a7583ec3-6910-4ee4-ad97-bec6382b7dc7" />
 
-##### b. Potentiometer (wires 3–5)
+#### b. Potentiometer (wires 3–5)
 
 Hold the potentiometer with the shaft facing you and the terminals pointing down. Solder one jumper wire to each terminal. From left to right, connect them to **3 (GND)**, **4 (A0, wiper)**, and **5 (3.3 V)**.
 
 <img alt="Potentiometer with a jumper wire soldered to each terminal" src="https://github.com/user-attachments/assets/a3a92940-721d-40bf-a030-1a024a674e49" />
 
-##### c. Pushbuttons (wires 6–9)
+#### c. Pushbuttons (wires 6–9)
 
 Loosen each terminal screw, insert one end of a jumper wire, and retighten the screw.
 
