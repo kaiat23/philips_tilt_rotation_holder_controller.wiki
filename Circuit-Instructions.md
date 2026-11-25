@@ -16,7 +16,7 @@
 3. Confirm on the ESP8266 is blinking
 ### Building the Circuit
 
-The diagram below shows the breadboard layout on the left and the external components on the right. Each unnumbered line between two breadboard holes represents a solid-core wire. Each green number corresponds to a jumper wire, and indicates which jumper wire ends plug together.
+The diagram below shows the breadboard layout on the left and the external components on the right. Each unnumbered line between two breadboard holes represents a solid-core wire. Each green number corresponds to a jumper wire and indicates which jumper wire ends plug together.
 
 <img alt="Circuit diagram showing the breadboard wiring and numbered connections to the binding posts, potentiometer, and pushbuttons" src="https://github.com/user-attachments/assets/43176b6f-fa30-4e97-8a9e-234aebca25f5" />
 
