@@ -100,14 +100,13 @@ Use male-to-male jumper wires for the external components. Attach one end to the
 
    <img alt="Jumper wires soldered to the binding posts" src="https://github.com/user-attachments/assets/a7583ec3-6910-4ee4-ad97-bec6382b7dc7" />
 
-2. **Potentiometer (wires 3–5).** Hold the potentiometer with the shaft facing you and the three terminals pointing down. From left to right, solder one jumper wire to each terminal for **3 (GND)**, **4 (A0, wiper)**, and **5 (3.3 V)**.
+2. **Potentiometer (wires 3–5).** Hold the potentiometer with the shaft facing you. From left to right, solder one jumper wire to each terminal for **3 (GND)**, **4 (A0, wiper)**, and **5 (3.3 V)**.
 
    <img alt="Potentiometer with a jumper wire soldered to each terminal" src="https://github.com/user-attachments/assets/a3a92940-721d-40bf-a030-1a024a674e49" />
 
-3. **Pushbuttons (wires 6–9).** Loosen each terminal screw, insert one end of a jumper wire, and retighten the screw. Use wires **6 and 7** for the upper pushbutton in the diagram and wires **8 and 9** for the lower pushbutton.
+3. **Pushbuttons (wires 6–9).** Loosen each terminal screw, insert one end of a jumper wire, and retighten the screw. 
 
    <img alt="Pushbuttons with jumper wires attached to the screw terminals" src="https://github.com/user-attachments/assets/d1dc0505-55bf-42ca-a006-cc8710f372ec" />
 
-Plug each component wire into the breadboard jumper with the same number.
 
 
