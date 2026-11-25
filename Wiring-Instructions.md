@@ -26,3 +26,5 @@
 >   delay(2000);
 > }
 >```
+3. Solder jumper wires to the breadboard. All jumpers soldered to the breadboard should be male to female jumper wires, with the male end soldered to the breadboard.
+4. Solder 
