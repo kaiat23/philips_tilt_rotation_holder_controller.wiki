@@ -46,4 +46,4 @@ Then, upload the following code to the ESP8266. The motor should alternate betwe
 
 3. Solder jumper wires to the breadboard. All jumpers soldered to the breadboard should be male-to-female jumper wires, with the male end soldered to the breadboard.
 4. Attach male-to-male jumper wires to each pushbutton screw terminal: unscrew the terminals, insert one end into the terminal, re-screw. 
-5. Solder male-to-male jumper wires to the potentiometer. Looking at the potentiometer from the top down, from left to right,
+5. Solder a male-to-male jumper wire to each of the three potentiometer terminals. With the potentiometer shaft facing you (as pictured), connect the left terminal to GND, the center terminal (wiper) to the analog input, and the right terminal to 3.3 V.
