@@ -47,7 +47,8 @@ Then, upload the following code to the ESP8266. The motor should alternate betwe
 4. Solder a male-to-male jumper wire to each binding post.
 <img alt="binding posts" src="https://github.com/user-attachments/assets/a7583ec3-6910-4ee4-ad97-bec6382b7dc7" />
 
-5. Solder a male-to-male jumper wire to each of the three potentiometer terminals. With the potentiometer shaft facing you (as pictured below), connect the left terminal to GND, the center terminal (wiper) to the analog input, and the right terminal to 3.3 V. <img alt="potentiometer" src="https://github.com/user-attachments/assets/a3a92940-721d-40bf-a030-1a024a674e49" />
+5. Solder a male-to-male jumper wire to each of the three potentiometer terminals. With the potentiometer shaft facing you (as pictured below), connect the left terminal to GND, the center terminal (wiper) to the analog input, and the right terminal to 3.3 V. 
+<img alt="potentiometer" src="https://github.com/user-attachments/assets/a3a92940-721d-40bf-a030-1a024a674e49" />
 
 6. Attach a male-to-male jumper wire to each pushbutton screw terminal by loosening the screw, inserting one end of the jumper wire, and retightening the screw to secure it.
 
