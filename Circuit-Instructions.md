@@ -41,6 +41,8 @@ Solder one solid-core wire for each row in the table below.
 | Yellow | ESP8266 D1 (A14) | L9110H IA (A19) |
 | Blue | ESP8266 D2 (A13) | L9110H IB (A20) |
 
+<img alt="withsolidcorev2" src="https://github.com/user-attachments/assets/03b54a21-bc48-446e-9b25-319dc73883b1" />
+
 ### 2. Attach the motor output wires
 
 Solder the male ends of jumper wires **1** and **2** to the breadboard as shown below. Leave the female ends free.
@@ -90,8 +92,6 @@ With USB disconnected, solder the male end of each male-to-female jumper wire **
 | 7 | Blue | ESP8266 D7 (A6) | Pushbutton 1 |
 | 8 | Yellow | ESP8266 D6 (A7) | Pushbutton 2 |
 | 9 | Black | Lower − bus (GND), column 8 | Pushbutton 2 |
-
-<img alt="withsolidcorev2" src="https://github.com/user-attachments/assets/03b54a21-bc48-446e-9b25-319dc73883b1" />
 
 ### 4. Wire the external components
 
