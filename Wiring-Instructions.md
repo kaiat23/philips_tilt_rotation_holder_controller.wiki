@@ -1,5 +1,5 @@
-### Building the Circuit
-<img width="1412" height="798" alt="circuit_diagram" src="https://github.com/user-attachments/assets/bb384898-dd90-49fa-8e3f-db55bf208ce1" />
+### Building the 
+<img width="1412" height="798" alt="circuit_diagram" src="https://github.com/user-attachments/assets/ddba3224-0f48-4ec7-af20-07257dd6b700" />
 
 1. Solder the ESP8266 to the breadboard
 2. Solder the L9110H to the breadboard
