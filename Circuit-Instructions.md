@@ -16,6 +16,7 @@
 3. Confirm on the ESP8266 is blinking
 ### Building the Circuit
 <img alt="circuit diagram" src="https://github.com/user-attachments/assets/43176b6f-fa30-4e97-8a9e-234aebca25f5" />
+
 1. Solder the ESP8266, L9110H, and all solid-core wire connections to the breadboard before attaching the numbered jumper wires.
 2. Solder male-to-female jumper wires 1 and 2 to the breadboard, such that the male end soldered to the breadboard. These should connect to OA and OB pins of the L9110H H-bridge.
 > [!NOTE]
