@@ -46,8 +46,8 @@ Solder the male ends of jumper wires **1** and **2** to the breadboard as shown 
 
 | Jumper | Wire color | Breadboard endpoint | External endpoint |
 |---|---|---|---|
-| 1 | Red | L9110H OB (J18) | Left binding post |
-| 2 | Black | L9110H OA (J21) | Right binding post |
+| 1 | Red | L9110H OB (J18) | Positive binding post |
+| 2 | Black | L9110H OA (J21) | Negative binding post |
 
 > [!TIP]
 > **Optional motor test.** At this stage, you can check that the motor runs in both directions before wiring the remaining components. With USB disconnected, connect wire **1** to one terminal of a toy motor and wire **2** to the other.
