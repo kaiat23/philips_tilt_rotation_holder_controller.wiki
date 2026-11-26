@@ -94,6 +94,7 @@ The figure below shows the assembled top section with all four side panels insta
 
 ## Final construction
 
+<img alt="assembled" src="https://github.com/user-attachments/assets/4d91251d-f75d-49ec-ba67-d2b9da8ebdf9" />
 
 
 
