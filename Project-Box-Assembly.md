@@ -72,6 +72,11 @@ Once connected, slide the side panel with the mounted components into the groove
 ### 2. Connect the jumper wires and extension cable
 With USB disconnected, connect jumper wires **1–2** extending from the breadboard to the corresponding jumper wires extending from the binding posts, following the circuit diagram and wiring table below. Wrap each connection individually with electrical tape to insulate it and help prevent accidental disconnection during assembly.
 
+| Jumper | Wire color | Breadboard endpoint | External endpoint |
+|---|---|---|---|
+| 1 | Red | L9110H OB (J18) | Positive binding post |
+| 2 | Black | L9110H OA (J21) | Negative binding post |
+
 Insert the male Micro-USB connector of the extension cable into the Micro-USB port on the ESP8266. The photo below shows the assembled top panel with all jumper wires and the extension cable connected.
 <img alt="side connected" src="https://github.com/user-attachments/assets/3b4fd45d-1612-4c41-821d-acef2d93746d" />
 
@@ -79,6 +84,7 @@ Insert the male Micro-USB connector of the extension cable into the Micro-USB po
 <img alt="before bottom" src="https://github.com/user-attachments/assets/079d805b-2534-4ed3-9dad-13ac0b30b674" />
 
 ## Final construction
+
 
 
 
