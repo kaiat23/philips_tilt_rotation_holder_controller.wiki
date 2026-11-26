@@ -1,6 +1,5 @@
 ## Connecting to the Motor Terminals
 <img alt="motor terminals" src="https://github.com/user-attachments/assets/844b3c95-0338-4846-806a-f7e17205e774" />
-erminals" src="https://github.com/user-attachments/assets/a767789b-76df-426a-ab19-9e7fb4ee2c1e" />
 
 1. Using a flathead screwdriver, unscrew the screw on the body of the holder, indicated in the figure above. 
 2. Remove the panel freed by removing the screw
