@@ -43,7 +43,7 @@ For each row in the table below, cut a piece of solid-core wire to fit between t
 The photo below shows the board with all solid-core wires installed.
 <img alt="withsolidcorev2" src="https://github.com/user-attachments/assets/03b54a21-bc48-446e-9b25-319dc73883b1" />
 
-### 2. Attach the motor output wires
+### 3. Attach the motor output wires
 
 Solder the male ends of jumper wires **1** and **2** to the breadboard as shown below. Leave the female ends free.
 
@@ -79,7 +79,7 @@ Solder the male ends of jumper wires **1** and **2** to the breadboard as shown 
 > }
 >```
 
-### 3. Attach the remaining jumper wires
+### 4. Attach the remaining jumper wires
 
 With USB disconnected, solder the male end of each male-to-female jumper wire **3–9** to the breadboard location listed below. Leave the female ends free for now. 
 
@@ -93,7 +93,7 @@ With USB disconnected, solder the male end of each male-to-female jumper wire **
 | 8 | Yellow | ESP8266 D6 (A7) | Pushbutton 2 |
 | 9 | Black | Lower − bus (GND), column 8 | Pushbutton 2 |
 
-### 4. Wire the external components
+### 5. Wire the external components
 
 Use male-to-male jumper wires for the external components. Attach one end to the component as described below. The free end will plug into the matching female jumper on the breadboard.
 
@@ -115,13 +115,12 @@ Loosen each terminal screw, insert one end of a jumper wire, and retighten the s
 
 <img alt="Pushbuttons with jumper wires attached to the screw terminals" src="https://github.com/user-attachments/assets/d1dc0505-55bf-42ca-a006-cc8710f372ec" />
 
-### 5. Upload the code
+### 6. Upload the code
 
-1. Reconnect the ESP8266 to your computer via USB.
-2. Download one of the following sketches, depending on whether you want to enable Wi-Fi control:
+Download one of the following sketches, depending on whether you want to enable Wi-Fi control:
    - [InPlaneRotationControl.ino](https://github.com/kaiat23/philips_tilt_rotation_holder_controller/blob/main/InPlaneRotationControl.ino) — Manual and Wi-Fi control.
    - [InPlaneRotationManual.ino](https://github.com/kaiat23/philips_tilt_rotation_holder_controller/blob/main/InPlaneRotationManual.ino) — Manual control only.
-3. Open the sketch in the Arduino IDE and upload it to the ESP8266.
+Then, open the sketch in the Arduino IDE, reconnect the ESP8266 to your computer via USB, and upload the sketch to the ESP8266.
 
 > [!TIP]
 > **Recommended controller test.** With USB disconnected, connect the jumper wires wires 3–9 to their corresponding external components, as shown in the circuit diagram. Connect wires **1** and **2** directly to the toy motor used in the earlier motor test rather than to the binding posts.
