@@ -27,5 +27,6 @@ Using an M2.5 hand tap, cut threads into the four pilot holes indicated in the f
 
 
 ## Final construction
+<img alt="before bottom" src="https://github.com/user-attachments/assets/079d805b-2534-4ed3-9dad-13ac0b30b674" />
 
 
