@@ -92,9 +92,18 @@ The box is sized to accommodate the breadboard and wiring snugly, limiting movem
 The figure below shows the assembled top section with all four side panels installed.
 <img alt="before bottom" src="https://github.com/user-attachments/assets/079d805b-2534-4ed3-9dad-13ac0b30b674" />
 
-## Final construction
+## Final Assembly
 
-<img alt="assembled" src="https://github.com/user-attachments/assets/4d91251d-f75d-49ec-ba67-d2b9da8ebdf9" />
+Place the bottom section of the box onto the assembled top section, aligning the four mounting holes in the bottom section with the corresponding threaded holes in the top section.
 
+Insert one M2.5 × 30 mm screw into each of the four mounting holes and tighten using a 2.5 mm hex key.
+
+The photo below shows the bottom of the box with all four screws installed.
+
+<img alt="Bottom of the assembled project box with all four screws installed" src="https://github.com/user-attachments/assets/5d2e69d1-310c-4383-a0bd-c8f57a9fbf70" />
+
+Turn the project box upright. The controller assembly is now complete.
+
+<img alt="Fully assembled in-plane rotation holder controller" src="https://github.com/user-attachments/assets/4d91251d-f75d-49ec-ba67-d2b9da8ebdf9" />
 
 
