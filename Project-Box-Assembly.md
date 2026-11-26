@@ -1,4 +1,4 @@
-## Creating the box
+## Creating the Box
 
 ### 1. 3D print the box components
 
