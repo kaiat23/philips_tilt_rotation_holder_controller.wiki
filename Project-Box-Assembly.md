@@ -83,9 +83,13 @@ Insert the male Micro-USB connector of the extension cable into the Micro-USB po
 > [!TIP]
 > **Recommended final controller test.** Before continuing with the box assembly, test the controller with the specimen holder outside the microscope. Connect the banana plugs extending from the holder to the corresponding binding posts on the controller. Plug a Micro-USB cable into the panel-mounted USB extension cable and connect the other end to a power source. Verify that the pushbuttons and potentiometer control the direction and speed of rotation as intended. If you uploaded the Wi-Fi-enabled sketch, also test the web interface. Once testing is complete, disconnect the controller from power and unplug the banana plugs.
 
-### 3. 
-Slide the other three sides between the corresponing grooves in the top section, and put the breadboard and wires inside the box. The box should be sized such that the wires basicaly just bariely fit and so they keep it in place but if it feels loose you an use additional electrical tape to mount components inside the box to avoid any exposed sections touching 
-the figure below shows the assembled top with all 4 sides 
+### 3. Install the remaining side panels
+
+Slide the remaining three side panels into their corresponding grooves in the top section of the box. Carefully position the breadboard and wires within the enclosure.
+
+The box is sized to accommodate the breadboard and wiring snugly, limiting movement of the internal components. If any components are loose, use additional electrical tape to secure them in place. Ensure that exposed electrical connections cannot come into contact with one another and that no wires are pinched.
+
+The figure below shows the assembled top section with all four side panels installed.
 <img alt="before bottom" src="https://github.com/user-attachments/assets/079d805b-2534-4ed3-9dad-13ac0b30b674" />
 
 ## Final construction
