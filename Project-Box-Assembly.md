@@ -28,6 +28,7 @@ Place the potentiometer knob on top of the potentiometer and tighten the slug wi
 <img alt="potentiometer_knob" src="https://github.com/user-attachments/assets/e29a854b-b1af-4d81-bd68-940c908fbce0" />
 
 ### 3. Connect wires (3-9) to the corresponding components
+secure with electrical tape
 This picture shows what it looks like when its fully connected
 <img alt="top_connected" src="https://github.com/user-attachments/assets/aa4258b7-e792-4560-bf40-efc788ff298a" />
 
