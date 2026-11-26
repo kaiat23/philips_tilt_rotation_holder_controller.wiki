@@ -102,7 +102,6 @@ The photo below shows the bottom of the box with all four screws installed.
 <img alt="Bottom of the assembled project box with all four screws installed" src="https://github.com/user-attachments/assets/5d2e69d1-310c-4383-a0bd-c8f57a9fbf70" />
 
 Turn the project box upright. The controller assembly is now complete.
-
 <img alt="Fully assembled in-plane rotation holder controller" src="https://github.com/user-attachments/assets/4d91251d-f75d-49ec-ba67-d2b9da8ebdf9" />
 
 
