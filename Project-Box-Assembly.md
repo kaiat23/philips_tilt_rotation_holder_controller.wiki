@@ -20,6 +20,10 @@ Using an M2.5 hand tap, cut threads into the four pilot holes indicated in the f
 ## Assembling the top
 ### 1. Mount components to the top
 Attach the
+Insert the potentiometer from what will become the inside of the box into the smallest hole . Put the washer on, then the nut. Tighten with the 10mm screw. The nut and washer should be on the outside of the box
+- Put both buttons in from the outside in. And then there should be a nut on what will be the inside for each. Hand tighten the nut
+- Place the potentiometer knob on top of the potentiometer and tighten the slug with the 2mm allen wrench until firmly affixed
+
 <img alt="top_assembled" src="https://github.com/user-attachments/assets/347b2083-83fb-4dba-a42e-97ee136fa695" />
 <img alt="potentiometer_knob" src="https://github.com/user-attachments/assets/e29a854b-b1af-4d81-bd68-940c908fbce0" />
 <img alt="top_connected" src="https://github.com/user-attachments/assets/aa4258b7-e792-4560-bf40-efc788ff298a" />
