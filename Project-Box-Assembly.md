@@ -23,7 +23,8 @@ Using an M2.5 hand tap, cut threads into the four pilot holes indicated in the f
 <img alt="top_connected" src="https://github.com/user-attachments/assets/aa4258b7-e792-4560-bf40-efc788ff298a" />
 
 ## Assembling the sides
-<img alt="side" src="https://github.com/user-attachments/assets/b114194f-ef15-426f-b5c9-29ea686ee110" />
+<img alt="side panel" src="https://github.com/user-attachments/assets/b114194f-ef15-426f-b5c9-29ea686ee110" />
+<img alt="side connected" src="https://github.com/user-attachments/assets/3b4fd45d-1612-4c41-821d-acef2d93746d" />
 
 
 ## Final construction
