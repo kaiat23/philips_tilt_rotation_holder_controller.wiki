@@ -1,8 +1,22 @@
 ## Creating the box
-### 1. 3D print 
->[!NOTE]
-> If you lack access to a 3D printer, you can alternatively create the box by machining
+
+### 1. 3D print the box components
+
+Download the two STL files linked below and print one copy of each.
+
+- [box_sides.stl](https://github.com/kaiat23/philips_tilt_rotation_holder_controller/blob/main/box_sides.stl)
+- [box_top_and_bottom.stl](https://github.com/kaiat23/philips_tilt_rotation_holder_controller/blob/main/box_top_and_bottom.stl)
+
+STEP files are also provided for those who wish to modify the box design:
+- [box_sides.step](https://github.com/kaiat23/philips_tilt_rotation_holder_controller/blob/main/box_sides.step)
+- [box_top_and_bottom.step](https://github.com/kaiat23/philips_tilt_rotation_holder_controller/blob/main/box_top_and_bottom.step)
+
+> [!NOTE]
+> If you do not have access to a 3D printer, the box components can alternatively be fabricated by machining using the provided STEP files as a reference. Commercial project box enclosures are also readily available on Amazon and can be adapted by drilling holes to accommodate the panel-mounted components.
+
 ### 2. Tap 
+Using an M2.5 hand tap, cut threads into the four pilot holes indicated in the figure above. Keep the tap perpendicular to the surface and turn it slowly, periodically backing it out to clear accumulated plastic debris. Avoid applying excessive force, as this may damage the printed part. Tapping fluid is not needed.
+
 ## Assembling the top
 <img alt="top_assembled" src="https://github.com/user-attachments/assets/347b2083-83fb-4dba-a42e-97ee136fa695" />
 <img alt="potentiometer_knob" src="https://github.com/user-attachments/assets/e29a854b-b1af-4d81-bd68-940c908fbce0" />
