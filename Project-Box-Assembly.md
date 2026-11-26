@@ -33,7 +33,7 @@ This picture shows what it looks like when its fully connected
 <img alt="top_connected" src="https://github.com/user-attachments/assets/aa4258b7-e792-4560-bf40-efc788ff298a" />
 
 This picture is the circuit diagram:
-
+<img alt="Circuit diagram showing the breadboard wiring and numbered connections to the binding posts, potentiometer, and pushbuttons" src="https://github.com/user-attachments/assets/43176b6f-fa30-4e97-8a9e-234aebca25f5" />
 
 | Jumper | Wire color | Breadboard endpoint | External endpoint |
 |---|---|---|---|
