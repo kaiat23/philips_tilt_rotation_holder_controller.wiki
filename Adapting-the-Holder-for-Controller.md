@@ -8,4 +8,4 @@ erminals" src="https://github.com/user-attachments/assets/a767789b-76df-426a-ab1
 3. Cut two sections of hook-up wire, and solder one to each of the motor terminals, as indicated in the figure above.
 >[!WARNING]
 >The length of this wire determines the maximum distance between the holder and the controller. When choosing the wire length, keep in mind that the controller must also be connected to a power source, either a power bank or an outlet.
-4. Solder banana plugs connectors onto the wires.
+4. Solder banana plugs onto the end of the wires.
