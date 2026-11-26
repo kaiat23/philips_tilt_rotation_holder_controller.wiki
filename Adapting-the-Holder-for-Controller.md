@@ -5,5 +5,5 @@
 2. Remove the panel freed by removing the screw
 3. Solder jumper wire to the motor terminals, as indicated in the figure above.
 >[!WARNING]
->The length of this wire will constrain the maximum distance between the holder and the controller.
+>The length of this wire determines the maximum distance between the holder and the controller. When choosing the wire length, keep in mind that the controller must also be connected to a power source, either a power bank or an outlet.
 4. Solder banana plugs connectors onto the wires.
