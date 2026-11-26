@@ -120,7 +120,7 @@ Loosen each terminal screw, insert one end of a jumper wire, and retighten the s
 1. Reconnect the ESP8266 to your computer via USB.
 2. Download one of the following sketches, depending on whether you want to enable Wi-Fi control:
    - [InPlaneRotationControl.ino](https://github.com/kaiat23/philips_tilt_rotation_holder_controller/blob/main/InPlaneRotationControl.ino) — Manual and Wi-Fi control.
-   - [InPlaneRotationManual.ino](https://github.com/kaiat23/philips_tilt_rotation_holder_controller/blob/main/InPlaneRotationManual.ino)) — Manual control only.
+   - [InPlaneRotationManual.ino](https://github.com/kaiat23/philips_tilt_rotation_holder_controller/blob/main/InPlaneRotationManual.ino) — Manual control only.
 3. Open the sketch in the Arduino IDE and upload it to the ESP8266.
 
 > [!TIP]
