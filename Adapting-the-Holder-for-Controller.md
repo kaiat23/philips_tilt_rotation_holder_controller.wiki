@@ -7,3 +7,4 @@
 >[!WARNING]
 >The length of this wire determines the maximum distance between the holder and the controller. When choosing the wire length, keep in mind that the controller must also be connected to a power source, either a power bank or an outlet.
 4. Solder banana plugs onto the end of the wires.
+5. Reattach the panel to the body of the holder using the screw removed in Step 1. Do not fully tighten the screw, as a small gap between the panel and the holder body is needed to accommodate the added wires.
