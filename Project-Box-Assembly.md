@@ -57,10 +57,25 @@ The photo below shows the assembled top panel with all jumper wires connected to
 <img alt="Assembled top panel with jumper wire connections to the breadboard" src="https://github.com/user-attachments/assets/aa4258b7-e792-4560-bf40-efc788ff298a" />
 
 ## Assembling the Side Panels
-### 1. Mount components to the side panel with holes
-- Screw the panel mount extension cord on, with the nut on the side that will be inside the hand tighten. It doesn't matter which side you take as the inside because 
-<img alt="side panel" src="https://github.com/user-attachments/assets/b114194f-ef15-426f-b5c9-29ea686ee110" />
+### 1. Mount the components to the side panel
+> [!NOTE]
+> The side panels, including the panel with through-holes for mounting components, are symmetrical. Either face can serve as the interior-facing side, but ensure that all components are mounted with the same orientation relative to the interior and exterior of the box.
+
+- **USB extension cable:** Insert the panel-mount USB extension cable through its corresponding hole from the outside of the box. Thread the retaining nut onto the connector from the inside of the box and hand-tighten it.
+- **Binding posts:** Insert both binding posts through their respective holes from the outside of the box. From the inside, place the solder lug (with the jumper wire attached), followed by the washer and then the retaining nut, onto each binding post. Hand-tighten each nut.
+
+The photo below shows the interior-facing side of the panel with all components mounted.
+<img alt="Interior-facing side of the side panel with the USB extension cable and binding posts mounted" src="https://github.com/user-attachments/assets/b114194f-ef15-426f-b5c9-29ea686ee110" />
+
+Once connected, slide the side panel with the mounted components between the grooves with the pilot holes on the 
+
+### 2. Connect the jumper wires and extension cable
+With USB disconnected, connect jumper wires **1–2** extending from the breadboard to the corresponding jumper wires extending from the binding posts, following the circuit diagram and wiring table below. Wrap each connection individually with electrical tape to insulate it and help prevent accidental disconnection during assembly.
+
+Insert the male Micro-USB connector of the extension cable into the Micro-USB port on the ESP8266. The photo below shows the assembled top panel with all jumper wires and the extension cable connected.
 <img alt="side connected" src="https://github.com/user-attachments/assets/3b4fd45d-1612-4c41-821d-acef2d93746d" />
+
+### 2. Connect the jumper wires and extension cable
 <img alt="before bottom" src="https://github.com/user-attachments/assets/079d805b-2534-4ed3-9dad-13ac0b30b674" />
 
 ## Final construction
