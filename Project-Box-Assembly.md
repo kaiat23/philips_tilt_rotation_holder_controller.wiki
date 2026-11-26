@@ -33,6 +33,17 @@ This picture shows what it looks like when its fully connected
 
 This picture is the circuit diagram:
 
+
+| Jumper | Wire color | Breadboard endpoint | External endpoint |
+|---|---|---|---|
+| 3 | Black | Upper − bus (GND), column 14 | Potentiometer |
+| 4 | Purple | ESP8266 A0 (J15) | Potentiometer (wiper) |
+| 5 | Red | Upper + bus (3.3 V), column 16 | Potentiometer |
+| 6 | Black | Lower − bus (GND), column 5 | Pushbutton 1 |
+| 7 | Blue | ESP8266 D7 (A6) | Pushbutton 1 |
+| 8 | Yellow | ESP8266 D6 (A7) | Pushbutton 2 |
+| 9 | Black | Lower − bus (GND), column 8 | Pushbutton 2 |
+
 ## Assembling the sides
 <img alt="side panel" src="https://github.com/user-attachments/assets/b114194f-ef15-426f-b5c9-29ea686ee110" />
 <img alt="side connected" src="https://github.com/user-attachments/assets/3b4fd45d-1612-4c41-821d-acef2d93746d" />
