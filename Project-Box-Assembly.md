@@ -54,12 +54,14 @@ The photo below shows the assembled top panel with all jumper wires connected to
 
 <img alt="Assembled top panel with jumper wire connections to the breadboard" src="https://github.com/user-attachments/assets/aa4258b7-e792-4560-bf40-efc788ff298a" />
 
-## Assembling the sides
+## Assembling the Side Panels
+### 1. Mount components to the side panel with holes
+- Screw the panel mount extension cord on, with the nut on the side that will be inside the hand tighten. It doesn't matter which side you take as the inside because 
 <img alt="side panel" src="https://github.com/user-attachments/assets/b114194f-ef15-426f-b5c9-29ea686ee110" />
 <img alt="side connected" src="https://github.com/user-attachments/assets/3b4fd45d-1612-4c41-821d-acef2d93746d" />
-
+<img alt="before bottom" src="https://github.com/user-attachments/assets/079d805b-2534-4ed3-9dad-13ac0b30b674" />
 
 ## Final construction
-<img alt="before bottom" src="https://github.com/user-attachments/assets/079d805b-2534-4ed3-9dad-13ac0b30b674" />
+
 
 
