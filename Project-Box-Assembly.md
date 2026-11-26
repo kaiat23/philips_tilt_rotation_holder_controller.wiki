@@ -67,7 +67,7 @@ The photo below shows the assembled top panel with all jumper wires connected to
 The photo below shows the interior-facing side of the panel with all components mounted.
 <img alt="Interior-facing side of the side panel with the USB extension cable and binding posts mounted" src="https://github.com/user-attachments/assets/b114194f-ef15-426f-b5c9-29ea686ee110" />
 
-Once connected, slide the side panel with the mounted components between the grooves with the pilot holes on the 
+Once connected, slide the side panel with the mounted components into the grooves between two adjacent corner posts of the top section of the box.
 
 ### 2. Connect the jumper wires and extension cable
 With USB disconnected, connect jumper wires **1–2** extending from the breadboard to the corresponding jumper wires extending from the binding posts, following the circuit diagram and wiring table below. Wrap each connection individually with electrical tape to insulate it and help prevent accidental disconnection during assembly.
