@@ -23,6 +23,8 @@ Using an M2.5 hand tap, cut threads into the four pilot holes indicated in the f
 
 - **Potentiometer:** Insert the potentiometer through the smallest hole from the inside of the box. Place the washer and then the nut onto the threaded shaft from the outside of the box. Tighten the nut using a 10 mm wrench.
 - **Pushbuttons:** Insert both pushbuttons through their respective holes from the outside of the box. Thread the retaining nut onto each pushbutton from the inside of the box and hand-tighten it.
+> [!NOTE]
+> In the instructions above, the interior-facing side of the top panel refers to the side on which the four screw holes are visible. The opposite side faces the exterior of the box.
 
 The photo below shows the top panel with all three components mounted.
 
