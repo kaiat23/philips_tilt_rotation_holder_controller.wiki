@@ -99,7 +99,8 @@ Place the bottom section of the box onto the assembled top section, aligning the
 Insert one M2.5 × 30 mm screw into each of the four mounting holes and tighten using a 2.5 mm hex key.
 
 The photo below shows the bottom of the box with all four screws installed.
-<img alt="bottom" src="https://github.com/user-attachments/assets/d5f5846a-832c-43a8-8404-7fe77cd3d4d6" />
+
+<img alt="bottom" src="https://github.com/user-attachments/assets/80e6cb67-5a70-4fad-b0a5-a13bf8a5e441" />
 
 Turn the project box upright. The controller assembly is now complete.
 <img alt="Fully assembled in-plane rotation holder controller" src="https://github.com/user-attachments/assets/4d91251d-f75d-49ec-ba67-d2b9da8ebdf9" />
