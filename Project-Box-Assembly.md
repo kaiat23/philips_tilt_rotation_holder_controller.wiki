@@ -14,7 +14,7 @@ STEP files are also provided for those who wish to modify the box design:
 > [!NOTE]
 > If you do not have access to a 3D printer, the box components can alternatively be fabricated by machining using the provided STEP files as a reference. Commercial project box enclosures are also readily available on Amazon and can be adapted by drilling holes to accommodate the panel-mounted components.
 
-### 2. Tap 
+### 2. Tap screw holes
 Using an M2.5 hand tap, cut threads into the four pilot holes indicated in the figure above. Keep the tap perpendicular to the surface and turn it slowly, periodically backing it out to clear accumulated plastic debris. Avoid applying excessive force, as this may damage the printed part. Tapping fluid is not needed.
 
 ## Assembling the top
@@ -23,6 +23,8 @@ Using an M2.5 hand tap, cut threads into the four pilot holes indicated in the f
 <img alt="top_connected" src="https://github.com/user-attachments/assets/aa4258b7-e792-4560-bf40-efc788ff298a" />
 
 ## Assembling the sides
+<img alt="side" src="https://github.com/user-attachments/assets/b114194f-ef15-426f-b5c9-29ea686ee110" />
+
 
 ## Final construction
 
