@@ -115,8 +115,17 @@ Loosen each terminal screw, insert one end of a jumper wire, and retighten the s
 
 <img alt="Pushbuttons with jumper wires attached to the screw terminals" src="https://github.com/user-attachments/assets/d1dc0505-55bf-42ca-a006-cc8710f372ec" />
 
-### 5. Upload code
-Reattach the usb.
-You can either use the wifi enabled code or the non-wifi enabled code (link the code files)
-Upload the sketch
-The controller should function at this point if you plug in the jumper wires to their associated ... this is a reccomended test at this point. After this, you can proceed to project box assembly (link that part of the wiki)
+### 5. Upload the code
+
+1. Reconnect the ESP8266 to your computer via USB.
+2. Download one of the following sketches, depending on whether you want to enable Wi-Fi control:
+   - [InPlaneRotationControl.ino](../../blob/main/InPlaneRotationControl.ino) — Manual and Wi-Fi control.
+   - [InPlaneRotationManual.ino](../../blob/main/InPlaneRotationManual.ino) — Manual control only.
+3. Open the sketch in the Arduino IDE and upload it to the ESP8266.
+
+> [!TIP]
+> **Recommended controller test.** With USB disconnected, connect the numbered jumper wires to their corresponding external components, as shown in the circuit diagram. Connect wires **1** and **2** directly to the toy motor used in the earlier motor test rather than to the binding posts.
+>
+> Reconnect the ESP8266 to USB and verify that you can control the direction and speed of the motor using the pushbuttons and potentiometer. If you uploaded the Wi-Fi-enabled sketch, also test the web interface.
+
+Before proceeding to [Project Box Assembly](Project-Box-Assembly), disconnect the ESP8266 from USB and unplug all jumper wire connections between the breadboard and the external components.
