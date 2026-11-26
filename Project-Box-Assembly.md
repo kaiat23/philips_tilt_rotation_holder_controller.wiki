@@ -99,7 +99,6 @@ Place the bottom section of the box onto the assembled top section, aligning the
 Insert one M2.5 × 30 mm screw into each of the four mounting holes and tighten using a 2.5 mm hex key.
 
 The photo below shows the bottom of the box with all four screws installed.
-
 <img alt="Bottom of the assembled project box with all four screws installed" src="https://github.com/user-attachments/assets/5d2e69d1-310c-4383-a0bd-c8f57a9fbf70" />
 
 Turn the project box upright. The controller assembly is now complete.
