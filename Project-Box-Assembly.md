@@ -11,6 +11,8 @@ STEP files are also provided for those who wish to modify the box design:
 - [box_sides.step](https://github.com/kaiat23/philips_tilt_rotation_holder_controller/blob/main/box_sides.step)
 - [box_top_and_bottom.step](https://github.com/kaiat23/philips_tilt_rotation_holder_controller/blob/main/box_top_and_bottom.step)
 
+<img alt="cad breakdown" src="https://github.com/user-attachments/assets/43cf9d3d-2de9-4dff-8140-e9f61bb9d173" />
+
 > [!NOTE]
 > If you do not have access to a 3D printer, the box components can alternatively be fabricated by machining using the provided STEP files as a reference. Commercial project box enclosures are also readily available and can be adapted by drilling holes to accommodate the panel-mounted components.
 
