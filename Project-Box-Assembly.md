@@ -81,7 +81,7 @@ Insert the male Micro-USB connector of the extension cable into the Micro-USB po
 <img alt="side connected" src="https://github.com/user-attachments/assets/3b4fd45d-1612-4c41-821d-acef2d93746d" />
 
 > [!TIP]
-> **Recommended final controller test.** Before continuing with the box assembly, test the controller with the specimen holder outside the microscope. Connect the banana plugs extending from the holder to the corresponding binding posts on the controller. Plug a Micro-USB cable into the panel-mounted USB extension cable and connect the other end to a power source. Verify that the pushbuttons and potentiometer control the direction and speed of rotation as intended. If you uploaded the Wi-Fi-enabled sketch, also test the web interface. Once testing is complete, disconnect the controller from power and unplug the banana plugs.
+> **Recommended final controller test.** Before continuing with the box assembly, test the controller with the specimen holder outside the microscope. Connect the banana plugs extending from the holder to the corresponding binding posts on the controller. Plug a Micro-USB cable into the panel-mounted USB extension cable and connect the other end to a power source. Verify that the pushbuttons and potentiometer control the direction and speed of rotation as intended. If you uploaded the Wi-Fi-enabled sketch, also test the web interface. Refer to the [Using the Controller](https://github.com/kaiat23/philips_tilt_rotation_holder_controller#using-the-controller) section of the project README for an overview of the manual and Wi-Fi controls. Once testing is complete, disconnect the controller from power and unplug the banana plugs.
 
 ### 3. Install the remaining side panels
 
