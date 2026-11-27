@@ -126,6 +126,6 @@ Then, open the sketch in the Arduino IDE, reconnect the ESP8266 to your computer
 > [!TIP]
 > **Recommended controller test.** With USB disconnected, connect the jumper wires wires 3–9 to their corresponding external components, as shown in the circuit diagram. Connect wires **1** and **2** directly to the toy motor used in the earlier motor test rather than to the binding posts.
 >
-> Reconnect the ESP8266 to USB and verify that you can control the direction and speed of the motor using the pushbuttons and potentiometer. If you uploaded the Wi-Fi-enabled sketch, also test the web interface.
+> Reconnect the ESP8266 to USB and verify that you can control the direction and speed of the motor using the pushbuttons and potentiometer. If you uploaded the Wi-Fi-enabled sketch, also test the web interface. Refer to the [Using the Controller](https://github.com/kaiat23/philips_tilt_rotation_holder_controller#using-the-controller) section of the project README for an overview of the manual and Wi-Fi controls.
 
 Before proceeding to [Project Box Assembly](Project-Box-Assembly), disconnect the ESP8266 from USB and unplug all jumper wire connections between the breadboard and the external components.
